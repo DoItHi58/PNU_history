@@ -1,52 +1,58 @@
-# Duha Kang (강두하)
-- B.S. Candidate in Molecular Biology & Computer Engineering (Double Major)
-- Pusan National University
-- Email: rmflsqhdl030@pusan.ac.kr, rmflsqhdl030@naver.com
-- Research Interests: Aging, Transcriptomics, RNA Quality Control, Precision Medicine
+# PNU Undergraduate Portfolio
 
-## Tech Stack & Skills
-- Bioinformatics: RNA-seq Pipeline (Kallisto, DESeq2, RUVSeq), Batch Effect Correction, GO Analysis
-- Algorithms: Data Structures, Graph Theory (PCCP Lv.2 Qualified)
-- Wet Lab: Mammalian Cell Culture, PCR, Western Blot
+This repository curates my undergraduate research, coursework projects, and presentation materials at Pusan National University. The focus is not to archive every submitted file, but to document the questions I worked on, the methods I used, and the role I played in each project.
 
-## Project Summary
-| Project | Role | Key Tools | Summary |
-| :--|:--|:--|:--|
-| Transcriptomics |  |  |  |
-| Circadian rhythm simulation |  |  |  |
-| Drug Dynamics simulation |  |  |  |
+## About
 
-## Detailed Projects
-### 1. Evolutionary Conservation of NMD Activity and Its Role in Aging
-KAIST URP (Summer 2025) | Prof. Seung-Jae Lee Lab
+- Name: Duha Kang (강두하)
+- Affiliation: Pusan National University
+- Major: Molecular Biology and Computer Engineering
+- Interests: aging, RNA quality control, transcriptomics, spatial transcriptomics, systems biology, reproducible analysis
 
-Objective: Investigate transcriptomic changes in Upf1-depleted Neuro-2A cells to understand NMD's role in aging.
+## Highlights
 
-Methodology:
+| Area | Project | Role / Focus | Details |
+|---|---|---|---|
+| Transcriptomics | KAIST BioURP 2025 | Upf1-depleted Neuro-2A RNA-seq analysis, DEG exploration, functional interpretation | [research/kaist-biourp-2025](research/kaist-biourp-2025/) |
+| Spatial transcriptomics | Capstone project | Data preparation, highly variable gene selection, spatial neighborhood graph construction | [projects/capstone-spatial-transcriptomics](projects/capstone-spatial-transcriptomics/) |
+| Software | PrimerFlow | Biological primer-design knowledge translated into a software workflow | [projects/primer-flow](projects/primer-flow/) |
+| Wet lab / data analysis | Undergraduate research | HaCaT circadian rhythm experiments, qPCR/luciferase data organization | [research/undergraduate-research](research/undergraduate-research/) |
+| Coursework | Bio-clock projects | Circadian rhythm theme explored through digital logic and adventure design courses | [coursework/digital-logic-bio-clock](coursework/digital-logic-bio-clock/), [coursework/adventure-design-bio-clock](coursework/adventure-design-bio-clock/) |
+| Web | Web basics project | HTML/CSS-based introductory web project and practice artifacts | [coursework/web-basics-project](coursework/web-basics-project/) |
+| Presentation | BMAA academic festival | Literature-based presentation on Beta-N-methylaminoalanine metabolism and effects | [presentations/bmaa-academic-festival](presentations/bmaa-academic-festival/) |
 
-Preprocessing: QC (FastQC) & Pseudoalignment (Kallisto).
+## Repository Map
 
-Correction: Removed batch effects using RUVSeq and NOISeq .
+```text
+.
+├─ research/
+│  ├─ kaist-biourp-2025/
+│  └─ undergraduate-research/
+├─ projects/
+│  ├─ capstone-spatial-transcriptomics/
+│  └─ primer-flow/
+├─ coursework/
+│  ├─ digital-logic-bio-clock/
+│  ├─ adventure-design-bio-clock/
+│  ├─ web-basics-project/
+│  └─ molecular-biology-lab/
+├─ presentations/
+│  └─ bmaa-academic-festival/
+├─ activities/
+│  └─ sam-berlin-program/
+└─ docs/
+```
 
-Analysis: Identified DEGs (DESeq2) and performed ORA (DAVID).
+## Curation Policy
 
-Key Finding: Reduced NMD activity significantly downregulated autophagy-related genes, suggesting a conserved aging mechanism.
+Public folders contain summaries, selected artifacts, and reproducible notes when they can be shared safely. Application drafts, scholarship documents, raw private records, personal identifiers, and large original media files are intentionally excluded from the public history.
 
-👉 Go to Project Code
+Large presentations or videos are represented with PDF exports, short clips, screenshots, or external links when appropriate. This keeps the repository readable and avoids GitHub's single-file upload limits.
 
-### 2. Analysis of Circadian Rhythm in HaCaT Cells
-Undergraduate Researcher (Spring 2024) | Pusan National University
+## Skills Represented
 
-Objective: Observe physiological changes in keratinocytes under circadian rhythm disruption.
-
-Contribution: Performed cell culture and molecular assays; analyzed expression patterns of clock genes.
-
-👉 Go to Project Details
-
-## Certificates & Awards
-- PCCP (Programmers Certified Coding Professional) Lv. 2
-- Yangyoung Foundation Full Scholarship
-- JLPT N2
-
-## Contact
-If you have any questions about my code or research, please contact me at rmflsqhdl030@pusan.ac.kr.
+- Bioinformatics: RNA-seq preprocessing, pseudoalignment, DESeq2, RUVSeq, NOISeq, GO/ORA analysis
+- Spatial transcriptomics: preprocessing, HVG selection, spatial adjacency graph construction
+- Wet lab: mammalian cell culture, PCR/qPCR, reporter assay data handling
+- Programming: Python, R, HTML/CSS, basic algorithm design, data documentation
+- Collaboration: team project planning, presentation design, research communication
