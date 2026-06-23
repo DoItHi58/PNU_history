@@ -1,0 +1,15 @@
+scanpy
+squidpy
+anndata
+pandas
+numpy
+scipy
+scikit-learn
+matplotlib
+seaborn
+torch
+torch-geometric
+streamlit
+plotly
+pillow
+requests
