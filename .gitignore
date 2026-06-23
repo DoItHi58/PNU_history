@@ -21,3 +21,14 @@ node_modules/
 # Local-only staging area for private review
 private/
 _local/
+
+# Capstone data/model artifacts
+*.h5
+*.h5ad
+*.pt
+*.pth
+*.ckpt
+*.webm
+*.mp4
+training_log.csv
+config.json
